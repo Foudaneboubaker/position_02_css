@@ -1,0 +1,29 @@
+div{
+  width: 150px;
+  height: 100px;
+}
+.d1{
+  position: relative;
+  top: 100px;
+  background-color: red;
+}
+.d2{
+  position: absolute;
+  top: 30px;
+  background-color: blue;
+}
+.d3{
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  background-color: green;
+}
+/* used the section for position fixed*/
+
+section{
+  width: 100px;
+  height: 100px;
+  background-color: yellow;
+  position: relative;
+  top: 700px;
+}
